@@ -20,7 +20,7 @@
 - [ ] publish to https://marketplace.visualstudio.com/
 - [ ] verify installing latest version
 
-# dothttp-runner <-- dothttp
+# dothttp-runner dependency update dothttp
 - [ ] get urls from #dotextensions-build add new entry
 - [ ] update
 
