@@ -8,7 +8,7 @@
 
 # dothttp-wasm
 - [ ] apply patch from https://github.com/cedric05/dothttp-wasm
-- [ ] publish to pypi (currently manual)
+- [ ] publish to pypi (currently manual) [`python setup.py sdist`] need to publish tar.gz for it to work in browsers
 
 # dotextensions-build
 - [ ] update version in https://github.com/cedric05/dotextensions-build/blob/main/.github/workflows/release.yml (linux and windows builds are taken care by it)
