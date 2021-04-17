@@ -24,5 +24,5 @@
 - [ ] get urls from #dotextensions-build add new entry
 - [ ] update
 
-# update release notes
-- [ ] https://www.dothttp.dev/15-03-2021-vscode-extension
+# dothttp-docs
+- [ ] update docs and release announcement https://github.com/cedric05/dothttp-docs
