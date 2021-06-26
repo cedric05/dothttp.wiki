@@ -7,6 +7,8 @@
 - [ ] create tag from main branch
 - [ ] publish to pypi (mostly taken care of github actions)
 
+https://blog.marcnuri.com/triggering-github-actions-across-different-repositories/
+
 # dothttp-wasm
 > https://github.com/cedric05/dothttp-wasm/
 - [ ] apply patch from https://github.com/cedric05/dothttp-wasm
