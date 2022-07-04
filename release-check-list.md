@@ -38,3 +38,8 @@ https://blog.marcnuri.com/triggering-github-actions-across-different-repositorie
 # dothttp-playground
 > https://github.com/cedric05/dothttp-playground
 - [ ] add new templates
+
+
+# dotbook
+> https://github.com/cedric05/dotbook
+- [ ] release dotbook
