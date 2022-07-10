@@ -1,3 +1,10 @@
+![Dependency](https://www.plantuml.com/plantuml/svg/TP5DZeCm34RtdC8Nc0jqCUfDK226HXCSnZzgkVqu1I74q0qamkzzDhwB1bQRSXEBFbHd-Fe6F-9BaIGLaXlar77WfJcLr6Fx33B13TwlpbAEMzNswLWwvx2CN8oY0uLo8eI8Kwb4_uFSpei-2lrhe7rxdN72Nh3UEko32K8POFJ-UfSScSyInen1SDK838M1ZIZH2C_a-QQmzk762y5XdeeXkz84vJ9jonBGKaFy_cieAYVrbJCDMnkGI3JaZ77FgPLDSq8E4l-TlZL_hkEPrE7sk9tyZ6pH--BlID6c_0S0
+)
+
+
+
+
+
 # Dothttp
 Core dsl builder of dothttp
 
@@ -51,3 +58,7 @@ help issues while integration to check request params
 [try link](https://req.dothttp.dev/)
 
 [docs link](https://docs.dothttp.dev/blog/2021/01/29/curl-generator)
+
+
+
+
