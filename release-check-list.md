@@ -2,21 +2,23 @@
 
 # dothttp
 > https://github.com/cedric05/dothttp
-- [ ] update version
+- [ ] update version in https://github.com/cedric05/dothttp/blob/main/dothttp/__version__.py
 - [ ] push to main branch
-- [ ] create tag from main branch
-- [ ] publish to pypi (mostly taken care of github actions)
+- [ ] create release/tag with `v0.0.49a1`(where 49 version, alpha 1) from main branch via https://github.com/cedric05/dothttp/releases/new
+- [x] github actions will publish publish to pypi (mostly taken care of github actions)
 
 https://blog.marcnuri.com/triggering-github-actions-across-different-repositories/
 
 # dothttp-wasm
 > https://github.com/cedric05/dothttp-wasm/
 - [ ] apply patch from https://github.com/cedric05/dothttp-wasm
-- [ ] publish to pypi (automation started) [`python setup.py sdist`] need to publish tar.gz for it to work in browsers
+- [ ] publish to pypi (automation started) via invoking action https://github.com/cedric05/dothttp-wasm/actions/workflows/python-publish.yml with `version of dothttp-wasm to release` as `v0.0.49a1`(where 49 version, alpha 1)
 
 # dotextensions-build
 > https://github.com/cedric05/dotextensions-build
-- [ ] update version in https://github.com/cedric05/dotextensions-build/blob/main/.github/workflows/release.yml (linux and windows builds are taken care by it)
+- invoke github actions via https://github.com/cedric05/dotextensions-build/actions/workflows/release.yml with params:
+ - set `dothttp python package version` to `0.0.49a1` (exclude `v` from version of dothttp)
+ - set `binary version of python package` to `0.0.49a1` (exclude `v` from version of dothttp)  
 
 # dothttp-runner
 > https://github.com/cedric05/dothttp-runner
