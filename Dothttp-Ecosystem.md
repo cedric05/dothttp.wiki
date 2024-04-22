@@ -59,6 +59,25 @@ help issues while integration to check request params
 
 [docs link](https://docs.dothttp.dev/blog/2021/01/29/curl-generator)
 
+# Dotbook
 
+Dothttp output response viewer for dothttp-runner can parse/view most http response types.
+
+[link](https://github.com/cedric05/dotbook) 
+
+# Pin Folders
+
+Pin api folder in vscode sidebar for easier access. no need to open again and again.
+
+[link](https://github.com/cedric05/vscode-pin-folders)
+
+# Dothttp Pack
+
+Dothttp Extension pack, which installs three extensions which are (dothttp-runner, dotbook, Pin folders)
+
+[Link](https://github.com/cedric05/dothttp-extension-pack)
+
+
+[Pin Folders](https://github.com/cedric05/vscode-pin-folders)
 
 
