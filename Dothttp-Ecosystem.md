@@ -86,7 +86,7 @@ Which lets you import insomnia collections into dothttp format.
 
 [link](https://github.com/cedric05/dothttp_insomnia_importer)
 
-# Dothttp 
+# Dothttp-test
 
 Which lets you run dothttp requests in sequential manner and generate pyttest xml reports. [incomplete]
 
