@@ -80,4 +80,14 @@ Dothttp Extension pack, which installs three extensions which are (dothttp-runne
 
 [Pin Folders](https://github.com/cedric05/vscode-pin-folders)
 
+# Dothttp Insomnia Importer
 
+Which lets you import insomnia collections into dothttp format.
+
+[link](https://github.com/cedric05/dothttp_insomnia_importer)
+
+# Dothttp 
+
+Which lets you run dothttp requests in sequential manner and generate pyttest xml reports. [incomplete]
+
+[link](https://github.com/cedric05/dothttp-test)
